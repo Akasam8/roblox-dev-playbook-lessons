@@ -7,6 +7,8 @@
 - **Every action needs visible feedback.** Purchases, upgrades and completed tasks should all respond with clear visual (ideally audio too) feedback. Have Claude audit the game for actions that give none. — @momentumcash, [video](https://www.tiktok.com/@momentumcash/video/7705152064304729375), 2026-11-06
 - **Give every weapon its own feel via recoil, shake, aim speed and sound.** Ask an agent for a weapon system that scales recoil, camera shake, aim speed and sound with each weapon's weight and power, then have it playtest and tune each gun so they feel clearly different. — @momentumcash, [video](https://www.tiktok.com/@momentumcash/video/7709997598370794765), 2026-11-19
 - **Randomise sound pitch slightly so repeats don't grate.** Vary the pitch of frequent sounds (hits, footsteps, pickups) within roughly 0.92-1.08 so the same clip never plays identically twice. — @momentumcash, [video](https://www.tiktok.com/@momentumcash/video/7710016283063962911), 2026-11-19
+- **Borrow Mario Kart's exaggerated animation and sound for small moments.** Ask Claude to research how Mario Kart uses over-the-top animation and sound effects to make tiny events feel rewarding, then apply the same approach to your core mechanics. — @momentumcash, [video](https://www.tiktok.com/@momentumcash/video/7713702713069997343), 2026-11-29
+- **Study how Pixar uses colour to steer attention, then apply it.** Ask Claude to research Pixar's colour techniques for drawing the eye and use them on your map, UI and VFX so key things stand out. — @momentumcash, [video](https://www.tiktok.com/@momentumcash/video/7713714954100133151), 2026-11-29
 
 ## Menus
 
@@ -26,7 +28,7 @@
 
 ## Onboarding
 
-- **Replace text-wall tutorials with show-don't-tell guidance.** Kids won't read paragraphs on how to play and leave instantly; guide them by doing, with arrows and prompts. — @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7701029681012739358), 2026-10-26
+- **Replace text-wall tutorials with show-don't-tell guidance.** Kids won't read paragraphs on how to play and leave instantly; guide them by doing, with arrows and prompts. (x2) — @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7701029681012739358), 2026-10-26; @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7713691285218970893), 2026-11-29
 - **Skip the loading screen unless the game truly needs one.** A loading screen adds friction before the first moment of fun; only keep it for genuinely complex games. — @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7701029681012739358), 2026-10-26
 - **Use skippable NPC guides instead of text tutorials.** Have an NPC avatar walk players through the game, react to what they do and teach as they play; keep it quick, interactive and skippable so kids can jump straight into the fun. Can be built by prompting an AI agent. — @momentumcash, [video](https://www.tiktok.com/@momentumcash/video/7706325182645931294), 2026-11-09
 

@@ -34,7 +34,7 @@
 
 ## Ads purpose
 
-- **Treat early ads as buying data, not players.** Early ad spend may bring few concurrent players, but it gives you funnel and retention data to improve the game; be patient and act on that data instead of judging ads by instant CCU. (x3) — @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7690369952288754974), 2026-09-28; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7691880729000594719), 2026-10-02; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7692243083236216094), 2026-10-03
+- **Treat early ads as buying data, not players.** Early ad spend may bring few concurrent players, but it gives you funnel and retention data to improve the game; one creator suggests roughly 5-10 ad credits across 5-6 thumbnails for a week or two; be patient and act on that data instead of judging ads by instant CCU. (x4) — @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7690369952288754974), 2026-09-28; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7691880729000594719), 2026-10-02; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7692243083236216094), 2026-10-03; @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7713691285218970893), 2026-11-29
 - **Soft launch ads first, then go full budget.** Decide your total ad budget up front, then start with a small spend to collect data and fix the major problems (treat paid traffic as paid playtesters feeding your funnels), and only run the full daily budget once you're comfortable. — @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7706735080567295263), 2026-11-11
 
 ## Ad budget
