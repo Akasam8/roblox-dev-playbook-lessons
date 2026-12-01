@@ -25,6 +25,7 @@
 ## AI UI workflow
 
 - **Feed top games' UI screenshots to Claude connected to Figma.** Screenshot every UI element of 100k-1M CCU games, give them to Claude as references, and let it design similar UI in Figma via the Figma connector or a UI skill. This avoids the cheap look of default AI UI. (x4) — @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7695496071425821982), 2026-10-11; @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7699984887679290654), 2026-10-23; @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7702943456968150302), 2026-10-31; @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7703692515014135071), 2026-11-02
+- **Tell your AI to place UI inside Roblox's top inset bar.** Almost every new dev forgets to move the HUD, background darkening and menu chrome up into the top inset area beside the Roblox menu buttons, and AI won't do it unless you instruct it. Add it to your UI prompt and check it in a playtest. — @isaacrocreate, [video](https://www.tiktok.com/@isaacrocreate/video/7714135194122374421), 2026-12-01
 
 ## Onboarding
 
