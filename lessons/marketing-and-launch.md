@@ -8,7 +8,7 @@
 
 ## Algorithm
 
-- **Roblox promotes on stats, not spend.** If retention and engagement metrics aren't rising, ads or money won't make Roblox push the game. Fix the numbers first. (x2) — @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7701063760420687135), 2026-10-26; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7704510782293200159), 2026-11-05
+- **Roblox promotes on stats, not spend.** If retention and engagement metrics aren't rising, ads or money won't make Roblox push the game. Fix the numbers first; aim for your stats to sit near the 50th percentile or above on the creator dashboard, since the closer you get, the more organic promotion (e.g. Home recommendations) Roblox gives, so spend your effort on the issues that dashboard shows. (x3) — @adamdoesroblox, [video](https://www.tiktok.com/@adamdoesroblox/video/7701063760420687135), 2026-10-26; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7704510782293200159), 2026-11-05; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7714899258960301342), 2026-12-03
 
 ## Ads and sponsors
 
@@ -41,6 +41,8 @@
 
 - **Set aside a real ad budget, roughly $10-20 a day.** Games rarely take off without ads unless you already have a social audience. Budget around $10-20/day (or plan total Robux and campaign length first), fund it from a job or other income, and accept that some spend won't pay back. Budget for everything else too: AI subscriptions, freelance scripters/builders/animators, video makers and monetisation all cost money. (x7) — @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7689320571867335967), 2026-09-25; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7689329823054859551), 2026-09-25; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7690771417947753759), 2026-09-29; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7692564704618728735), 2026-10-03; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7697083956952304926), 2026-10-16; @isaacrocreate, [video](https://www.tiktok.com/@isaacrocreate/video/7698841425890331924), 2026-10-20; @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7706735376051735839), 2026-11-11
 - **A proven concept or strong social marketing can cut ad spend.** A game in an already-proven genre (e.g. a Steal-a-Brainrot-style game) may reach the 250 HEP gate on plays ads alone, while an unproven one may need engagement ads too; with successful social marketing the ad budget can be zero. *(Time-sensitive: check Roblox's current rules.)* — @isaacrocreate, [video](https://www.tiktok.com/@isaacrocreate/video/7706359489431178516), 2026-11-10
+
+- **Budget for an AI model and for ads before you start.** Roblox Studio's built-in AI isn't good enough yet to build a game alone, so plan to pay for a stronger AI model plus a separate ad budget; neither has to be huge, but neither is free. — @dsrstudiorblx, [video](https://www.tiktok.com/@dsrstudiorblx/video/7714898555810417951), 2026-12-03
 
 ## Ad creatives
 
